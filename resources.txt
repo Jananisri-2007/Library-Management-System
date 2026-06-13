@@ -1,0 +1,9 @@
+1|C++ programming|Bjarne Stroustrup|978725331|1||
+2|Blue Umberalla|Ruskin Bond|978725332|1||
+3|Data Structure|Mark Allen Weiss|978725333|0|13-06-2026|13-06-2026
+4|Computer Network Lecture|Andrew S.Tanenbaum|978725334|0|13-06-2026|
+5|Database Management System|Raghu Ramakrishnan|978725335|1||
+6|Operating System|Abraham Silberschatz|978725336|1||
+7|Artificial Intelligence Intro|Stuart Russell|978725337|1||
+8|Discrete Mathematics|Kenneth Rosen|978725338|1|13-06-2026|13-06-2026
+10|Ethical Hacking|Kevin Mitnick|978725340|1||

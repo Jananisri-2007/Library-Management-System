@@ -1,0 +1,79 @@
+=========================================
+     DIGITAL LIBRARY REPORT
+=========================================
+Generated On: 13-06-2026
+
+Total Books: 9
+
+ID           : 1
+Title        : C++ programming
+Author       : Bjarne Stroustrup
+ISBN         : 978725331
+Status       : Available
+Borrow Date  : 
+Return Date  : 
+-----------------------------------------
+ID           : 2
+Title        : Blue Umberalla
+Author       : Ruskin Bond
+ISBN         : 978725332
+Status       : Available
+Borrow Date  : 
+Return Date  : 
+-----------------------------------------
+ID           : 3
+Title        : Data Structure
+Author       : Mark Allen Weiss
+ISBN         : 978725333
+Status       : Available
+Borrow Date  : 
+Return Date  : 
+-----------------------------------------
+ID           : 4
+Title        : Computer Network Lecture
+Author       : Andrew S.Tanenbaum
+ISBN         : 978725334
+Status       : Available
+Borrow Date  : 
+Return Date  : 
+-----------------------------------------
+ID           : 5
+Title        : Database Management System
+Author       : Raghu Ramakrishnan
+ISBN         : 978725335
+Status       : Available
+Borrow Date  : 
+Return Date  : 
+-----------------------------------------
+ID           : 6
+Title        : Operating System
+Author       : Abraham Silberschatz
+ISBN         : 978725336
+Status       : Available
+Borrow Date  : 
+Return Date  : 
+-----------------------------------------
+ID           : 7
+Title        : Artificial Intelligence Intro
+Author       : Stuart Russell
+ISBN         : 978725337
+Status       : Available
+Borrow Date  : 
+Return Date  : 
+-----------------------------------------
+ID           : 8
+Title        : Discrete Mathematics
+Author       : Kenneth Rosen
+ISBN         : 978725338
+Status       : Available
+Borrow Date  : 
+Return Date  : 
+-----------------------------------------
+ID           : 10
+Title        : Ethical Hacking
+Author       : Kevin Mitnick
+ISBN         : 978725340
+Status       : Available
+Borrow Date  : 
+Return Date  : 
+-----------------------------------------
